@@ -1,0 +1,7 @@
+{
+  "name": "Bible Unified Pro - Iranian Christian Church",
+  "description": "A high-end, responsive Bible reading and church community platform with RTL support, AI assistance, and an interactive onboarding tour.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
